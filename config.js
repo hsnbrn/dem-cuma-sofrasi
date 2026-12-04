@@ -1,0 +1,1 @@
+window.DEM_CONFIG = {url: '', key: 'BURAYA_PUBLISHABLE_KEY'};
