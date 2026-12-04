@@ -1,1 +1,1 @@
-window.DEM_CONFIG = {url: '', key: 'BURAYA_PUBLISHABLE_KEY'};
+window.DEM_CONFIG = {url: 'https://qgwgfzdkpgnddmlfwubg.supabase.co', key: 'sb_publishable_T-hJdfTpIt5693ZXVazDYQ_Ecvs7cQv'};
